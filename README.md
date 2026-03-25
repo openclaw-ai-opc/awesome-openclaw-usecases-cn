@@ -69,3 +69,7 @@
 | 名称 | 描述 |
 |------|------|
 | Polymarket Autopilot | 在预测市场上进行自动化模拟交易，包括回测、策略分析和每日表现报告。 |
+
+
+## 用例使用
+https://github.com/hesamsheikh/awesome-openclaw-usecases/tree/main/usecases
